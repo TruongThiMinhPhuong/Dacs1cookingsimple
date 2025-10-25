@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+        <title>Cookingsimple | Tạo Công Thức</title>
+        <link rel="stylesheet" type="text/css" href="styles/style_form.css">
+        <link rel="icon" href="../../assets/logos/title_icon.png" type="image/icon type">
+
+        <!--Google Fonts and icons-->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        
+        <!-- Unicons CDN Link for Icons -->
+        <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/thinline.css">
+
+        <!-- JavaScript -->
+        <script src="js/form_logic.js"></script>
+    </head>
+    <body>
+        <!--Navbar-->
+        <nav>
+            <ul class="menu-bar">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="material-icons">restaurant_menu</i>Cookingsimple
+                    </a>
+                </div>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="index.html#latest_recipes">Công Thức Mới</a></li>
+                <li><a href="index.html#cuisines">Món Ăn</a></li>
+                <li><a href="contact.html#home">Liên Hệ</a></li>
+                <li><a href="map.html">Khám Phá Công Thức</a></li>
+                <li><a href="create_recipe.html" style="text-decoration: none;">Tạo Công Thức</a></li>
+            </ul>
+        </nav>
+
+        <!--Main Form-->
+        <div class="recipe-form">
+            <h1>Gửi Công Thức Của Bạn</h1>
+            <p>Chia sẻ bí quyết tuyệt vời của bạn với<br>hàng ngàn người trên thế giới. Điền vào mẫu để bắt đầu!</p>
+            <div class="recipe-form-body">
+                <form id="create_recipe_form" autocomplete="off">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" oninvalid="setCustomValidity('Please Enter your name!')" oninput="setCustomValidity('')" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="password" oninvalid="setCustomValidity('Please Enter your email!')" oninput="setCustomValidity('')" required>
+
+                    <label for="recipe_name">Tên Công Thức</label>
+                    <input type="text" id="recipe_name" oninvalid="setCustomValidity('Please Enter your Recipe Name!')" oninput="setCustomValidity('')" required>
+
+                    <label for="description">Điền Công Thức</label>
+                    <textarea form="create_recipe_form" placeholder="Giới thiệu Công Thức" oninvalid="setCustomValidity('Please Enter About Recipe!')" oninput="setCustomValidity('')" required></textarea>
+
+                    <label for="description">Steps</label>
+                    <textarea form="create_recipe_form" placeholder="Nhập Hướng dẫn" oninvalid="setCustomValidity('Please Enter Instructions!')" oninput="setCustomValidity('')" required></textarea>
+
+                    <label for="ingredient_list">Thành Phần</label>
+                    <p>(Thêm nguyên liệu !)</p>
+                    <div id="ingredients">
+                        <input type="text" id="ingredient_1" placeholder="Nhập thành phần" required>
+                    </div>
+                    <br>
+                    <div class="btn">
+                        <button onclick="addIngredient()">+ Thêm thành phần</button>
+                        <button onclick="removeIngredient()">- Xóa thành phần</button>
+                    </div>
+
+                    <label for="category">Địa Điểm</label>
+                    <select id="category" oninvalid="setCustomValidity('Please Select Category!')" oninput="setCustomValidity('')" required>
+                        <option>Miền Nam Việt Nam</option>
+                        <option>Miền Trung Việt Nam</option>
+                        <option>Miền Bắc Việt Nam</option>
+                        <option>Korea</option>
+                        <option>Japan</option>
+                        <option>Món Tráng Miệng</option>
+                        <option>Đồ uống</option>
+                    </select>
+                    <br>
+
+                    <label for="vnv">chay/ mặn</label>
+                    <select id="vnv" oninvalid="setCustomValidity('Please Select Veg/Non-Veg!')" oninput="setCustomValidity('')" required>
+                        <option value="Veg">chay</option>
+                        <option value="Non-Veg">mặn</option>
+                    </select>
+                    <br>
+
+                    <label>Gửi Công Thức</label>
+                    <label for="food_image" id="file_label">
+                        Chọn loại Tệp<input type="file" id="food_image" oninvalid="setCustomValidity('Please Upload Recipe Image!')" oninput="setCustomValidity('')" required>
+                    </label>
+                    <br>
+                    <input type="submit" onclick="validateAndSubmit()" class="btn-primary" style="height: 40px; width: fit-content; margin-left: auto; margin-right: auto;" value="Submit Recipe"><br>
+                    <input type="reset" class="btn-primary" style="height: 40px; width: fit-content; margin-left: auto; margin-right: auto;" value="Clear">
+                </form>
+            </div>
+        </div>
+
+        
+          
+            <p  style="color: white; font-weight: bold">© 2022  Copyright, <a href="index.html" style="color: white; font-weight: bold;">Dish A Day</a></p>
+        </div>
+    </body>
+</html>

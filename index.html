@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+        <title>Cookingsimple | Trang Chủ</title>
+        <link rel="stylesheet" type="text/css" href="styles/style_index.css">
+
+        <!--Google Fonts-->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <link rel="icon" href="assets/logos/title_icon.png" type="image/icon type">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    </head>
+    <body>
+        <!--Navbar-->
+        <nav>
+            <ul class="menu-bar">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="material-icons">restaurant_menu</i>Cookingsimple
+                    </a>
+                </div>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="index.html#latest_recipes">Công Thức Mới</a></li>
+                <li><a href="index.html#cuisines">Món Ăn</a></li>
+                <li><a href="contact.html#home">Liên Hệ</a></li>
+                <li><a href="map.html">Khám Phá Công Thức</a></li>
+                <li><a href="create_recipe.html" style="text-decoration: none;">Tạo Công Thức</a></li>
+            </ul>
+        </nav>
+
+        <!--Welcome Content-->
+        <div class="container">
+            <table>
+                <tr>
+                    <td>
+                        <h1>Học. Nấu. Chia Sẻ.<br>Nấu ăn dẽ dàng.</h1>
+                        <p>Nấu cho mình, cho người và cho đời thêm vui.</p>
+                        <a class="btn-primary" style="text-decoration: none;" href="#search_recipes">Duyệt Công Thức</a>
+                    </td>
+                    <td>
+                        <img src="assets/main/main_plate.png">
+                    </td>
+                </tr>
+            </table>
+            
+            <h1 style="font-size: 3rem;">Tìm Kiếm </h1>
+            <form action="" id="search_recipes">
+                <input type="search" onkeyup="searchList()" placeholder="Tìm món ăn, công thức..." id="search_key">
+                <i class="fa fa-search" onclick="searchList()"></i>
+            </form>
+
+            <div class="variable_zone">
+
+            <!--Recipe Cards-->
+            <h2 id="latest_recipes">Công Thức Mới</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <a href="recipes/drinks/cafe_trung.html" target="_blank">
+                        <img src="assets/cusines/recipes/drinks/cafe-trung.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cafe Trứng</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/pho_ha_noi.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/pho-ha-noi-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Phở</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/thit_heo_cuon_banh_trang.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/thit-heo-cuon-banh-trang.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Thịt Heo Cuốn</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/com_tam.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/com-tam.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cơm Tấm</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/suong_sao.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/suong-sao.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Sương Sáo</h4>
+                </div>
+                
+            </div>
+            
+            <h2 id="cuisines">Miền Bắc Việt Nam</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <a href="recipes/north/bun_cha_.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/bun-cha-dac-san-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bún Chả</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/bun_dau_mam_tom.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/bun-dau-mam-tom-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bún Đậu Mắm Tôm</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/bun_moc_.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/bun-moc-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bún Mọc</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/bun_oc.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/bun-oc-mien-bac-.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bún Ốc</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/ca_kho.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/ca-kho-lang-vu-dai-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cá Kho </h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/cha_ca_la_vong.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/cha-ca-la-vong.jpeg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Chả Cá Lã Vọng</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/cha_muc.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/cha-muc-ha-long-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Chả Mực</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/pho_ha_noi.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/pho-ha-noi-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Phở</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/thit_lon_muoi_chua.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/thit-lon-muoi-chua-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Thịt Lợn Muối Chua</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/north/thit_trau_gac_bep.html" target="_blank">
+                        <img src="assets/cusines/recipes/north/thit-trau-gac-bep-dac-san-mien-bac.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Thịt Trâu Gác Bếp</h4>
+                </div>
+            </div>
+
+            <h2>Miền Trung Việt Nam</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <a href="recipes/central/banh_canh_quangbinh.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/banh-canh-quangbinh.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bánh Canh</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/banh_uot_hue.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/banh-uot-hue.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bánh ướt </h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/bun_ca_nha_trang.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/bun-ca-nha-trang.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bún Cá Nha Trang</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/cau_lau_quangnam.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/cau-lau-quangnam.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Câu Lầu</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/chao_luon_nghe_an.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/chao-luon-nghe-an.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cháo Lươn</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/com_hen_hue.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/com-hen-hue.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cơm Hến</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/my_quang_quangnam.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/my-quang-quangnam.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Mỳ Quảng</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/nem_nuong_nha_trang.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/nem-nuong-nha-trang.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Nem Nướng</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/thit_heo_cuon_banh_trang.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/thit-heo-cuon-banh-trang.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Thịt Heo Cuốn Bánh Tráng</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/central/yen_sao_nha_trang.html" target="_blank">
+                        <img src="assets/cusines/recipes/central/yen-sao-nha-trang.webp" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Yến Sào</h4>
+                </div>
+            </div>
+
+            <h2>Miền Nam Việt Nam</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <a href="recipes/south/banh_canh_ghe.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/banh-canh-ghe-vungtau.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bánh Canh Ghẹ</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/banh_trang_tron.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/banh-trang-tron-sai-gon.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bánh Tráng Trộn</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/banh_xoe.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/banh-xoe-cantho.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bánh Xèo</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/bun_rieu.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/bun-rieu-cua-1.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bún Riêu Cua</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/canh_kho_to.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/ca-kho-to.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cá Kho Tộ</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/com_tam.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/com-tam.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cơm Tấm</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/hu_tieu.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/hu-tieu-mon-an-dac-trung-cua-mien-nam.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Hủ Tiếu</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/lau_mam.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/lau-mam-cantho.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Lẩu Mắm</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/mam_chung.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/mam-chung.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Mắm Chưng</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/south/sui_cao.html" target="_blank">
+                        <img src="assets/cusines/recipes/south/sui-cao-sai-gon.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Sủi Cảo</h4>
+                </div>
+            </div>
+
+            <h2>Japan</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <a href="recipes/japan/banh_bach_tuot_takoyaki.html" target="_blank">
+                        <img src="assets/cusines/recipes/japan/banh-bach-tuot-takoyaki.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Takoyaki</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/japan/mi_udon.html" target="_blank">
+                        <img src="assets/cusines/recipes/japan/mi-udon.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Mỳ Udon</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/japan/sashimi.html" target="_blank">
+                        <img src="assets/cusines/recipes/japan/sashimi.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Sashimi</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/japan/sup-miso.html" target="_blank">
+                        <img src="assets/cusines/recipes/japan/sup-miso.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Súp Miso</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/japan/sushi.html" target="_blank">
+                        <img src="assets/cusines/recipes/japan/sushi.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Sushi</h4>
+                </div>
+            </div>
+            <h2>Korea</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <a href="recipes/Korea/canh_ga_sot_cay.html" target="_blank">
+                        <img src="assets/cusines/recipes/korea/canh-ga-sot-cay.jpeg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cánh Gà Sốt Cay</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/Korea/kimbap.html" target="_blank">
+                        <img src="assets/cusines/recipes/korea/kimbap.jpeg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Kimbap</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/Korea/kimchi.html" target="_blank">
+                        <img src="assets/cusines/recipes/korea/kimchi.jpeg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Kim Chi</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/Korea/mi_lanh_han_quoc.html" target="_blank">
+                        <img src="assets/cusines/recipes/korea/mi-lanh-han-quoc.jpeg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Mỳ Lạnh</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/Korea/mien_cuon_rong_bien_chien_gion.html" target="_blank">
+                        <img src="assets/cusines/recipes/korea/mien-cuon-rong-bien-chien-gion-thumbnail-1.jpeg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Miến Cuộn Rong Biển</h4>
+                </div>
+            </div>
+
+            <h2>Đồ Uống</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <a href="recipes/drinks/cafe_sua_da.html" target="_blank">
+                        <img src="assets/cusines/recipes/drinks/cafe-sua-da.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cafe Sữa Đá</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/drinks/cafe_trung.html" target="_blank">
+                        <img src="assets/cusines/recipes/drinks/cafe-trung.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Cafe Trứng </h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/drinks/nuoc_mia.html" target="_blank">
+                        <img src="assets/cusines/recipes/drinks/nuoc-mia-my-tho.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Nước Mía Mỹ Tho</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/drinks/rau_ma.html" target="_blank">
+                        <img src="assets/cusines/recipes/drinks/rau-ma.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Nước Rau Má </h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/drinks/tra_mot.html" target="_blank">
+                        <img src="assets/cusines/recipes/drinks/tra-mot-hoi-an.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Trà Mót Hội An</h4>
+                </div>
+            </div>
+
+            <h2>Món Tráng Miệng</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <a href="recipes/dessert/banh_chuoi_nuong.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/banh-chuoi-nuong.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bánh Chuối Nướng</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/banh_da_lon.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/banh-da-lon.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Bánh Da Lợn </h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/che_dua_dam.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/che-dua-dam.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Chè Dừa Dầm</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/che_khuc_bach.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/che-khuc-bach.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Chè Khúc Bạch </h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/che_nhan_hat_sen.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/che-vai-hat-sen.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Chè Nhãn Nhục Hạt Sen</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/che_nhan_nhuc.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/che-nhan-nhuc.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Chè Nhãn Nhục</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/che_trai_cay.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/che-trai-cay.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Chè Trái Cây</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/rau_cau_dua.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/rau-cau-dua.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Rau Câu Dừa</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/kem_chuoi.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/kem-chuoi.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Kem Chuối</h4>
+                </div>
+                <div class="recipe-card">
+                    <a href="recipes/dessert/suong_sao.html" target="_blank">
+                        <img src="assets/cusines/recipes/dessert/suong-sao.jpg" style="width: 250px; height: 370px; padding-left: 5px; padding-right: 5px;">
+                    </a>
+                    <h4>Sương Sáo</h4>
+                </div>
+            </div>
+            </div>
+            <br><br>
+
+
+        </div>
+    </div>
+
+    <p  style="color: white; font-weight: bold;"> © 2022  Copyright, <a href="index.html" style="color: white; font-weight: bold;">Cookingsimple</a></p>
+</div>
+       
+        <script src="js/index_logic.js"></script>
+    </body>
+</html>

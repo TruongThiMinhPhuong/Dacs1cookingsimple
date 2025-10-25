@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+        <title>Cookingsimple | Smart Map</title>
+        <link rel="stylesheet" type="text/css" href="styles/style_index.css">
+        <link rel="icon" href="../../assets/logos/title_icon.png" type="image/icon type">
+
+        <!--Google Fonts-->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    </head>
+    <body>
+        <!--Navbar-->
+        <nav>
+            <ul class="menu-bar">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="material-icons">restaurant_menu</i>Cookingsimple
+                    </a>
+                </div>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="index.html#latest_recipes">Công Thức Mới</a></li>
+                <li><a href="index.html#cuisines">Món Ăn</a></li>
+                <li><a href="contact.html#home">Liên Hệ</a></li>
+                <li><a href="map.html">Khám Phá Công Thức</a></li>
+                <li><a href="create_recipe.html" style="text-decoration: none;">Tạo Công Thức</a></li>
+            </ul>
+        </nav>
+
+        <div class="map">
+            <h1>Smart Map</h1>
+            <p>Khám phá công thức nấu ăn từ các món ăn trên khắp thế giới bằng cách sử dụng website của chúng tôi. <b>Smart Map</b>!</p>
+            <table>
+                <tr>
+                    <td>
+                        <img src="assets/main/map_recipes.png" alt="eurasia_map" width="700px" height="495px" usemap="#cusines">
+                        <map name="cusines">
+                            <area shape="rect" coords="" href="south_indian_map.html" alt="SOUTH INDIAN" target="display_area">
+                            <area shape="rect" coords="496,250,586,303" href="north_indian_map.html" alt="NORTH INDIAN" target="display_area">
+                            <area shape="rect" coords="592,229,653,283" href="chinese_map.html" alt="CHINESE" target="display_area">
+                            <area shape="rect" coords="283,200,342,246" href="italian_map.html" alt="ITALIAN" target="display_area">
+                        </map>
+                    </td>
+                    <td>
+                        <div class="cusine-map">
+                            <iframe src="map_default.html" title="display_area" name="display_area"></iframe>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+            <p style="color: white;">  © 2022  Copyright , <a href="index.html" style="color: white; font-weight: bold;">Cookingsmple</a></p>
+        </div>
+    </body>
+</html>
